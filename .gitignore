@@ -1,0 +1,23 @@
+# This repo is public. It holds app code and made-up sample data only.
+# Real people's information never goes in here; it belongs in a database with its own access rules.
+# These patterns stop common data and secret files from being added by mistake.
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.json
+!package.json
+*.sqlite
+*.db
+*.sql
+*.zip
+.env
+.env.*
+*.pem
+*.key
+secrets/
+data/
+exports/
+participants/
+private/
+.DS_Store
